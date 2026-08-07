@@ -7,14 +7,18 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies & Build Outputs
 node_modules
 dist
 dist-ssr
 .output
 .vinxi
-.tanstack/**
+.tanstack/
 .nitro
 *.local
+
+# Lock files / Generated Routes
+routeTree.gen.ts
 
 # Wrangler / Cloudflare
 .wrangler/
